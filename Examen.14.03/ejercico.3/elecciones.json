@@ -1,0 +1,52 @@
+[
+    {
+        "Departamento": "Cauca",
+        "Cantidad_Votantes_Hombres": 517737,
+        "Cantidad_Votantes_Mujeres": 536253
+    },
+    {
+        "Departamento": "Huila",
+        "Cantidad_Votantes_Hombres": 436929,
+        "Cantidad_Votantes_Mujeres": 449631
+    },
+    {
+        "Departamento": "Valle",
+        "Cantidad_Votantes_Hombres": 1707880,
+        "Cantidad_Votantes_Mujeres": 1939181
+    },
+    {
+        "Departamento": "Nari\u00f1o",
+        "Cantidad_Votantes_Hombres": 569634,
+        "Cantidad_Votantes_Mujeres": 610742
+    },
+    {
+        "Departamento": "Tolima",
+        "Cantidad_Votantes_Hombres": 557750,
+        "Cantidad_Votantes_Mujeres": 586819
+    },
+    {
+        "Departamento": "Antioquia",
+        "Cantidad_Votantes_Hombres": 2446140,
+        "Cantidad_Votantes_Mujeres": 2668546
+    },
+    {
+        "Departamento": "Caldas",
+        "Cantidad_Votantes_Hombres": 385821,
+        "Cantidad_Votantes_Mujeres": 425754
+    },
+    {
+        "Departamento": "Quindio",
+        "Cantidad_Votantes_Hombres": 231180,
+        "Cantidad_Votantes_Mujeres": 253303
+    },
+    {
+        "Departamento": "Meta",
+        "Cantidad_Votantes_Hombres": 400677,
+        "Cantidad_Votantes_Mujeres": 413858
+    },
+    {
+        "Departamento": "Putumayo",
+        "Cantidad_Votantes_Hombres": 125714,
+        "Cantidad_Votantes_Mujeres": 120412
+    }
+]

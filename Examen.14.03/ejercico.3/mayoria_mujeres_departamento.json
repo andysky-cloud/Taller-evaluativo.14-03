@@ -1,0 +1,74 @@
+[
+    {
+        "Departamento": "Cauca",
+        "Cantidad_Votantes_Hombres": 517737,
+        "Cantidad_Votantes_Mujeres": 536253,
+        "Total_Votantes": 1053990,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "Huila",
+        "Cantidad_Votantes_Hombres": 436929,
+        "Cantidad_Votantes_Mujeres": 449631,
+        "Total_Votantes": 886560,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "Valle",
+        "Cantidad_Votantes_Hombres": 1707880,
+        "Cantidad_Votantes_Mujeres": 1939181,
+        "Total_Votantes": 3647061,
+        "Porcentaje_Hombres": 0.47,
+        "Porcentaje_Mujeres": 0.53
+    },
+    {
+        "Departamento": "Nari\u00f1o",
+        "Cantidad_Votantes_Hombres": 569634,
+        "Cantidad_Votantes_Mujeres": 610742,
+        "Total_Votantes": 1180376,
+        "Porcentaje_Hombres": 0.48,
+        "Porcentaje_Mujeres": 0.52
+    },
+    {
+        "Departamento": "Tolima",
+        "Cantidad_Votantes_Hombres": 557750,
+        "Cantidad_Votantes_Mujeres": 586819,
+        "Total_Votantes": 1144569,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "Antioquia",
+        "Cantidad_Votantes_Hombres": 2446140,
+        "Cantidad_Votantes_Mujeres": 2668546,
+        "Total_Votantes": 5114686,
+        "Porcentaje_Hombres": 0.48,
+        "Porcentaje_Mujeres": 0.52
+    },
+    {
+        "Departamento": "Caldas",
+        "Cantidad_Votantes_Hombres": 385821,
+        "Cantidad_Votantes_Mujeres": 425754,
+        "Total_Votantes": 811575,
+        "Porcentaje_Hombres": 0.48,
+        "Porcentaje_Mujeres": 0.52
+    },
+    {
+        "Departamento": "Quindio",
+        "Cantidad_Votantes_Hombres": 231180,
+        "Cantidad_Votantes_Mujeres": 253303,
+        "Total_Votantes": 484483,
+        "Porcentaje_Hombres": 0.48,
+        "Porcentaje_Mujeres": 0.52
+    },
+    {
+        "Departamento": "Meta",
+        "Cantidad_Votantes_Hombres": 400677,
+        "Cantidad_Votantes_Mujeres": 413858,
+        "Total_Votantes": 814535,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    }
+]
